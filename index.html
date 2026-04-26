@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <meta charset="UTF-8">
+        <title>Мамлакатҳои араб</title>
+        <style>
+            body {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            .title {
+                max-width: 350px;
+                color: black;
+                font-weight: bold;
+                font-size: 28px;
+            }
+            .container {
+                padding: 10px;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .question {
+                color: black;
+                font-size: 26px;
+                font-weight: bold;
+            }
+            .btn {
+                padding: 20px;
+                background-color: gold;
+                border-radius: 5px;
+                color: black;
+                font-size: 26px;
+                border: 2px solid gold;
+                transition: 0.4s ease;
+            }
+            .btn2 {
+                padding: 20px;
+                background-color: gold;
+                border-radius: 5px;
+                color: black;
+                font-size: 26px;
+                border: 2px solid gold;
+                transition: 0.4s ease;
+            }
+            .grid {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                width: 500px;
+                padding: 10px;
+            }
+            .btn:hover {
+                cursor: pointer;
+                transform: scale(1.05);
+            }
+            .btn2:hover {
+                cursor: pointer;
+                transform: scale(1.05);
+            }
+        </style>
+    </head>
+    <body>
+        <p class="title">Тестҳо дар бораи мамлакатҳои араб</p>
+        <div class="container">
+            <p class="question">1) Мамлакатҳои араби ишғолкардаи туркҳо аз ҳамдигар бо чи фарқ медоштанд?</p>
+        </div>
+        <div class="grid">
+            <button class="btn">a) Бо забонҳояш</button>
+            <button class="btn">b) Бо урфу одат</button>
+        </div>
+        <div class="grid">
+            <button class="btn2">c) Аз рӯйи рушди иқтисодию иҷтимоии худ</button>
+        </div>
+        <p class="question">2) Яман соли чандум аз зери асорати мустамликавии Усмониён озод шуд?</p>
+        <div class="grid">
+            <button class="btn">a) соли 1764</button>
+            <button class="btn">b) соли 1665</button>
+            
+        </div>
+        <div class="grid">
+            <button class="btn2">c) соли 1645</button>
+            <button class="btn">d) соли 1675</button>    
+        </div>
+        <p class="question">3) Соли чандум аҳолии қоҳира ба муқобили режими туркию мамлукӣ шӯриш бардошт?</p>
+        <div class="grid">
+            <button class="btn">a) соли 1685</button>
+            <button class="btn">b) соли 1785</button>
+        </div>
+        <div class="grid">
+            <button class="btn">c) соли 1783</button>
+            <button class="btn2">d) соли 1795</button>
+        </div>
+        <p class="question">4) Бейи аз ҳама пуриқтидори мамлукҳо дар кадом шаҳр қароргоҳ дошт?</p>
+        <div class="grid">
+            <button class="btn">a) дар Димишқ</button>
+            <button class="btn">b) дар Бағдод</button>
+           
+        </div>
+        <div class="grid">
+            <button class="btn">c) дар Балх</button>
+            <button class="btn2">d) дар Қоҳира</button>
+        </div>
+        <script>
+            const correctbtns = document.querySelectorAll(".btn2")
+            correctbtns.forEach(correctbtn => {
+                correctbtn.addEventListener("click", () => {
+                    correctbtn.style.backgroundColor = 'green'
+                })
+            })
+            const wrongbtns = document.querySelectorAll(".btn")
+            wrongbtns.forEach(wrongbtn => {
+                wrongbtn.addEventListener("click", () => {
+                    wrongbtn.style.backgroundColor = 'red'
+                })
+            })
+        </script>
+    </body>
+</html>
